@@ -305,6 +305,8 @@ The Power BI report has three pages with a consistent **green and gold** color s
 
 A branded cover titled "Anambra State Government", a short description of the analysis and a **"View Dashboard"** button that navigates to the main dashboard.
 
+![title](https://github.com/ojigwejoyonyii/Anambra_State_Project_Analysis/blob/main/Image/TITLE%20PAGE.PNG)
+
 ### Page 2: Main dashboard
 
 - **KPI cards (four):** total projects, projects completed, projects in progress and projects in procurement.
@@ -312,13 +314,17 @@ A branded cover titled "Anambra State Government", a short description of the an
 - **Projects based on sector:** clustered bar chart of the ten sectors.
 - **Projects carried out in each local government area:** treemap.
 - **Slicers:** Year, Status, Work Type and Ownership.
+  
+![Dashboard1](https://github.com/ojigwejoyonyii/Anambra_State_Project_Analysis/blob/main/Image/DASHBOARD%201.PNG)
 
 ### Page 3: Detail dashboard
 
 - **Project status:** pie chart showing the share of In progress, Completed and In procurement projects.
 - **Project sub-sector categorisation:** clustered bar chart.
-- **Projects categorised by sector:** clustered column chart, which actually plots the Ownership field.
+- **Projects categorised by ownership:** clustered column chart, which actually plots the Ownership field.
 - **Slicers:** Year, Sector, Responsible MDA and Status.
+
+![dashboard2](https://github.com/ojigwejoyonyii/Anambra_State_Project_Analysis/blob/main/Image/DASHBOARD%202.PNG)
 
 ### Build approach
 
